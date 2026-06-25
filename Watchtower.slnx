@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Watchtower.vcxproj" Id="1d0a98f7-b14d-449b-8c58-87fcb8d350b3" />
+</Solution>
